@@ -1,0 +1,278 @@
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.app__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.app__eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.35em;
+  font-size: 0.7rem;
+  color: var(--neon);
+  margin: 0 0 0.6rem;
+}
+
+.app__sub {
+  color: var(--muted);
+  margin: 0.5rem 0 0;
+  max-width: 520px;
+}
+
+.app__badge {
+  border: 1px solid var(--neon);
+  padding: 0.4rem 0.8rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--neon);
+  background: rgba(20, 255, 220, 0.08);
+  border-radius: 999px;
+}
+
+.panel {
+  border: 1px solid rgba(20, 255, 220, 0.3);
+  background: rgba(13, 20, 26, 0.85);
+  box-shadow: 0 0 25px rgba(20, 255, 220, 0.08);
+  border-radius: 18px;
+  padding: 1.5rem;
+}
+
+.panel__grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  min-width: 0;
+}
+
+.field input {
+  background: rgba(9, 12, 16, 0.9);
+  border: 1px solid rgba(20, 255, 220, 0.4);
+  color: var(--text);
+  padding: 0.6rem 0.75rem;
+  border-radius: 10px;
+  font-family: 'Share Tech Mono', 'Courier New', monospace;
+  width: 100%;
+  max-width: 100%;
+  min-height: 44px;
+  line-height: 1.2;
+  display: block;
+  box-sizing: border-box;
+}
+
+.field select {
+  background: rgba(9, 12, 16, 0.9);
+  border: 1px solid rgba(20, 255, 220, 0.4);
+  color: var(--text);
+  padding: 0.55rem 0.7rem;
+  border-radius: 10px;
+  font-family: 'Share Tech Mono', 'Courier New', monospace;
+  width: 100%;
+  max-width: 100%;
+}
+
+.field--wide {
+  grid-column: 1 / -1;
+}
+
+
+.field--readonly strong {
+  font-size: 1.1rem;
+  color: var(--neon);
+}
+
+.layout {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+
+.chart {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.chart__title {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.chart__wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.chart__svg {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+}
+
+
+.ring {
+  fill: none;
+  stroke: rgba(20, 255, 220, 0.4);
+  stroke-width: 2;
+}
+
+.ring--inner {
+  stroke: rgba(255, 90, 200, 0.3);
+}
+
+.ray {
+  stroke: rgba(20, 255, 220, 0.25);
+  stroke-width: 1;
+}
+
+.zodiac {
+  fill: var(--text);
+  font-size: 10px;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+
+.planet {
+  fill: var(--accent);
+  stroke: rgba(255, 255, 255, 0.6);
+  stroke-width: 1;
+}
+
+.planet__label {
+  fill: var(--text);
+  font-size: 9px;
+}
+
+.table {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.table__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.table__value {
+  color: var(--neon);
+}
+
+.panel__note {
+  margin-top: 1rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.panel__lead {
+  margin: 0.5rem 0 1rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.insights {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.insight {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  background: rgba(7, 10, 13, 0.6);
+}
+
+.insight__title {
+  color: var(--neon);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.insight__meta {
+  margin: 0.4rem 0 0.6rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.insight__body {
+  font-size: 0.85rem;
+  color: var(--text);
+  margin-top: 0.3rem;
+}
+
+.insight__body span {
+  color: var(--accent);
+}
+
+@media (max-width: 720px) {
+  .app__header {
+    flex-direction: column;
+  }
+
+  .app {
+    padding: 1.5rem 1rem 2.5rem;
+    gap: 1.5rem;
+  }
+
+  .panel {
+    padding: 1.2rem;
+  }
+
+  .panel__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .field input {
+    font-size: 1rem;
+  }
+
+  input[type='date'],
+  input[type='time'] {
+    min-height: 48px;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .chart__svg {
+    max-width: 300px;
+  }
+
+  .insight {
+    padding: 0.8rem;
+  }
+}
+
+input[type='date'],
+input[type='time'] {
+  -webkit-appearance: none;
+  appearance: none;
+  padding-right: 2.2rem;
+}
